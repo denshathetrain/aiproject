@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-obsidian: #070A12;
+    --bg-navy: #0B1020;
+    --surface-panel: #11182C;
+    --surface-elevated: #172038;
+    --border-hairline: rgba(212, 175, 55, 0.16);
+    --border-subtle: rgba(148, 163, 184, 0.14);
+    --accent-gold: #D4AF37;
+    --accent-gold-bright: #F5C451;
+    --accent-violet: #8B5CF6;
+    --text-primary: #ECEFF7;
+    --text-muted: #94A3B8;
+  }
+
+  html {
+    font-family: "Plus Jakarta Sans", "Noto Sans KR", system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-obsidian);
+    color: var(--text-primary);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: var(--bg-obsidian);
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(139, 92, 246, 0.11), transparent 70%),
+      radial-gradient(ellipse 60% 40% at 85% 15%, rgba(212, 175, 55, 0.06), transparent 65%);
+    letter-spacing: 0.01em;
+  }
+}
+
+.font-display {
+  font-family: "Cinzel", "Noto Sans KR", serif;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.rpg-panel {
+  background-color: var(--surface-panel);
+  border: 1px solid var(--border-subtle);
+}
+
+.rpg-panel-gold {
+  background-color: var(--surface-panel);
+  border: 1px solid var(--border-hairline);
+}
+
+/* Custom subtle dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070A12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

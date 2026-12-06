@@ -1,0 +1,6 @@
+{
+  "name": "Life Quest",
+  "description": "현실의 공부, 운동, 독서, 생활 목표를 RPG 퀘스트로 수행하며 경험치와 골드를 획득해 성장하는 다크 판타지 자기관리 애플리케이션",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
